@@ -1,11 +1,107 @@
 {
   "schema_version": 1,
   "site_kind": "clubs",
-  "updated_at": "2026-10-15",
+  "updated_at": "2026-12-01",
   "default_year": 2026,
   "years": [
     2026
   ],
   "source_list_url": "https://github.com/DJU-SWCU/ai-oss-clubs/blob/main/clubs/2026/README.md",
-  "items": []
+  "items": [
+    {
+      "id": "boogie",
+      "title": "Boogie On & On",
+      "project_title": "프로젝트 정보 확인 중",
+      "year": 2026,
+      "category": "웹 서비스",
+      "summary": "프로젝트 소개와 연결할 공개 저장소를 확인하고 있습니다.",
+      "tags": [],
+      "link_status": "pending"
+    },
+    {
+      "id": "skynet",
+      "title": "SkyNET",
+      "project_title": "LabFlow",
+      "year": 2026,
+      "category": "개발 도구",
+      "summary": "Python 실험의 설정·지표·로그·결과 파일을 기록하고 웹에서 실행 결과를 조회·비교하는 실험 추적 프로젝트입니다.",
+      "tags": [],
+      "repository_url": "https://github.com/iian12/dju-labflow",
+      "link_status": "public"
+    },
+    {
+      "id": "meguk",
+      "title": "메국",
+      "project_title": "OSS Project CVE",
+      "year": 2026,
+      "category": "보안",
+      "summary": "오픈소스 취약점 분석 내용과 공개된 보안 권고 관련 자료를 정리하는 프로젝트입니다.",
+      "tags": [],
+      "repository_url": "https://github.com/S4lmon-SH/OSS_Project_CVE",
+      "link_status": "public"
+    },
+    {
+      "id": "buddy",
+      "title": "버디",
+      "project_title": "버디",
+      "year": 2026,
+      "category": "업무 지원",
+      "summary": "대학 장학금 지급 준비 업무를 지원하는 웹 기반 업무 보조 시스템 프로젝트입니다.",
+      "tags": [],
+      "link_status": "pending"
+    },
+    {
+      "id": "logiccube",
+      "title": "보안공방",
+      "project_title": "LogicCube",
+      "year": 2026,
+      "category": "IoT·보안",
+      "summary": "모듈형 IoT 보안 교육 플랫폼을 개발하는 프로젝트입니다.",
+      "tags": [],
+      "link_status": "pending"
+    },
+    {
+      "id": "wednesday",
+      "title": "수요일",
+      "project_title": "보안·장애복구 데이터베이스",
+      "year": 2026,
+      "category": "데이터베이스",
+      "summary": "라즈베리파이 기반 데이터베이스의 보안과 장애복구를 다루는 운영 시스템 프로젝트입니다.",
+      "tags": [],
+      "link_status": "pending"
+    },
+    {
+      "id": "airgap",
+      "title": "에어갭(AirGap)",
+      "project_title": "Intragram",
+      "year": 2026,
+      "category": "네트워크",
+      "summary": "같은 Wi-Fi·LAN의 기기를 직접 연결하는 P2P 메신저 프로젝트입니다. 서버나 별도 계정 없이 메시지와 파일을 주고받습니다.",
+      "tags": [],
+      "repository_url": "https://github.com/gnoyx2/Intragram",
+      "link_status": "public"
+    },
+    {
+      "id": "eclipse",
+      "title": "이클립스",
+      "project_title": "DJUSW Reposcope",
+      "year": 2026,
+      "category": "개발 도구",
+      "summary": "GitHub와 연동해 프로젝트 활동과 결과물을 관리하는 플랫폼 프로젝트입니다.",
+      "tags": [],
+      "repository_url": "https://github.com/neru-33/DJUSW-Reposcope",
+      "link_status": "public"
+    },
+    {
+      "id": "chronos",
+      "title": "크로노스",
+      "project_title": "마감이(MAGAMI)",
+      "year": 2026,
+      "category": "일정 관리",
+      "summary": "교내 공지와 비교과 일정을 정리하고 Google Calendar로 연결하는 마감일 관리 프로젝트입니다.",
+      "tags": [],
+      "repository_url": "https://github.com/DJU-Chronos/MAGAMI",
+      "link_status": "public"
+    }
+  ]
 }

@@ -49,10 +49,14 @@ function empty(title, description, actionText, actionUrl) {
 function render() {
   if (!data) return;
   const query = queryInput.value.trim().toLocaleLowerCase("ko");
+  const annual = data.items.filter(item => String(item.year) === yearSelect.value);
+  document.querySelector("#club-total").textContent = annual.length;
+  document.querySelector("#repository-total").textContent = annual.filter(item => safeUrl(item.repository_url)).length;
+  document.querySelector("#pending-total").textContent = annual.filter(item => !safeUrl(item.repository_url)).length;
   const items = data.items.filter(item =>
     String(item.year) === yearSelect.value &&
     (!categorySelect.value || item.category === categorySelect.value) &&
-    (!query || [item.title, item.summary, item.category, ...(item.tags || [])].join(" ").toLocaleLowerCase("ko").includes(query))
+    (!query || [item.title, item.project_title, item.summary, item.category, ...(item.tags || [])].join(" ").toLocaleLowerCase("ko").includes(query))
   );
   results.replaceChildren();
   const params = new URLSearchParams();
@@ -65,21 +69,31 @@ function render() {
     results.append(empty(kind === "clubs" ? "동아리 소개와 프로젝트를 준비하고 있습니다" : "공개할 캡스톤 프로젝트를 준비하고 있습니다", kind === "clubs" ? "공개 자료를 등록하면 동아리 소개와 프로젝트, 활동 기록을 이곳에서 찾아볼 수 있습니다." : "공개 자료를 등록하면 연도별 프로젝트와 코드·보고서·발표·시연 자료를 이곳에서 찾아볼 수 있습니다.", "GitHub의 연도별 목록 보기 ↗", data.source_list_url));
     return;
   }
-  meta.textContent = yearSelect.value + "년 · 검색 결과 " + items.length + "건";
+  meta.textContent = yearSelect.value + "년 · 동아리 " + items.length + "개";
   if (!items.length) {
     results.append(empty("검색 결과가 없습니다", "검색어 또는 분야를 바꾸거나 초기화 버튼을 눌러 전체 목록을 확인해 주세요.", "GitHub의 연도별 목록 보기 ↗", data.source_list_url)); return;
   }
   const grid = node("div", null, "records");
-  for (const item of items) {
+  for (const [index, item] of items.entries()) {
     const article = node("article", null, "record");
-    article.append(node("div", item.year + " · " + (item.category || "프로젝트"), "record-meta"));
-    const heading = node("h3"); heading.append(link(item.title, item.profile_url) || node("span", item.title)); article.append(heading);
-    article.append(node("p", item.summary));
-    const tags = node("div", null, "record-tags"); for (const tag of item.tags || []) tags.append(node("span", tag, "tag")); article.append(tags);
+    article.id = "club-" + item.id;
+    article.dataset.tone = String(index % 4);
+    const cover = link("", item.repository_url, "record-cover") || node("div", null, "record-cover");
+    if (cover.tagName === "A") cover.setAttribute("aria-label", item.title + " 프로젝트 GitHub 저장소 열기");
+    const symbol = node("span", "</>", "cover-symbol"); symbol.setAttribute("aria-hidden", "true");
+    cover.append(symbol, node("span", item.project_title || item.title, "cover-title"));
+    article.append(cover);
+    const body = node("div", null, "record-body");
+    body.append(node("div", item.year + " · " + (item.category || "프로젝트"), "record-meta"));
+    const heading = node("h3"); heading.append(link(item.title, item.repository_url) || node("span", item.title)); body.append(heading);
+    body.append(node("h4", item.project_title || "프로젝트", "project-title"));
+    body.append(node("p", item.summary));
+    const tags = node("div", null, "record-tags"); for (const tag of item.tags || []) tags.append(node("span", tag, "tag")); if (tags.children.length) body.append(tags);
     const links = node("div", null, "record-links");
-    const targets = kind === "clubs" ? [["소개", item.profile_url], ["프로젝트", item.repository_url], ["활동·성과", item.outcomes_url]] : [["소개", item.profile_url], ["코드", item.code_url], ["보고서", item.report_url], ["발표", item.slides_url], ["시연", item.demo_url]];
+    const targets = kind === "clubs" ? [["GitHub 저장소 보기", item.repository_url], ["활동·성과", item.outcomes_url]] : [["소개", item.profile_url], ["코드", item.code_url], ["보고서", item.report_url], ["발표", item.slides_url], ["시연", item.demo_url]];
     for (const [label, url] of targets) { const anchor = link(label + " ↗", url); if (anchor) links.append(anchor); }
-    if (links.children.length) article.append(links); grid.append(article);
+    if (!links.children.length) links.append(node("span", "공개 링크 준비 중", "pending-link"));
+    body.append(links); article.append(body); grid.append(article);
   }
   results.append(grid);
 }
