@@ -48,7 +48,8 @@
       "category": "업무 지원",
       "summary": "대학 장학금 지급 준비 업무를 지원하는 웹 기반 업무 보조 시스템 프로젝트입니다.",
       "tags": [],
-      "link_status": "pending"
+      "repository_url": "https://github.com/buddy-capstone/buddy-workspace",
+      "link_status": "public"
     },
     {
       "id": "logiccube",
