@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_kind": "clubs",
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "default_year": 2026,
   "years": [
     2026
@@ -58,17 +58,19 @@
       "category": "IoT·보안",
       "summary": "모듈형 IoT 보안 교육 플랫폼을 개발하는 프로젝트입니다.",
       "tags": [],
-      "link_status": "pending"
+      "repository_url": "https://github.com/baby407/LogicCube_Handoff",
+      "link_status": "public"
     },
     {
       "id": "wednesday",
       "title": "수요일",
-      "project_title": "보안·장애복구 데이터베이스",
+      "project_title": "eegxr",
       "year": 2026,
-      "category": "데이터베이스",
-      "summary": "라즈베리파이 기반 데이터베이스의 보안과 장애복구를 다루는 운영 시스템 프로젝트입니다.",
+      "category": "XR",
+      "summary": "뇌파와 턱 움직임을 활용해 XR 환경에서 상대를 선택하고 명령을 전달하는 오픈소스 입력 툴킷입니다.",
       "tags": [],
-      "link_status": "pending"
+      "repository_url": "https://github.com/suyoill/AI.OSS",
+      "link_status": "public"
     },
     {
       "id": "airgap",
