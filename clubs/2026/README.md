@@ -9,7 +9,7 @@
 | Boogie On & On | 프로젝트 정보 확인 중 | 프로젝트 소개와 연결할 공개 저장소를 확인하고 있습니다. | 공개 링크 준비 중 |
 | SkyNET | LabFlow | Python 실험의 설정·지표·로그·결과 파일을 기록하고 웹에서 실행 결과를 조회·비교하는 실험 추적 프로젝트입니다. | [GitHub 저장소](https://github.com/iian12/dju-labflow) |
 | 메국 | OSS Project CVE | 오픈소스 취약점 분석 내용과 공개된 보안 권고 관련 자료를 정리하는 프로젝트입니다. | [GitHub 저장소](https://github.com/S4lmon-SH/OSS_Project_CVE) |
-| 버디 | 버디 | 대학 장학금 지급 준비 업무를 지원하는 웹 기반 업무 보조 시스템 프로젝트입니다. | 공개 링크 준비 중 |
+| 버디 | 버디 | 대학 장학금 지급 준비 업무를 지원하는 웹 기반 업무 보조 시스템 프로젝트입니다. | [GitHub 저장소](https://github.com/buddy-capstone/buddy-workspace) |
 | 보안공방 | LogicCube | 모듈형 IoT 보안 교육 플랫폼을 개발하는 프로젝트입니다. | [GitHub 저장소](https://github.com/baby407/LogicCube_Handoff) |
 | 수요일 | eegxr | 뇌파와 턱 움직임을 활용해 XR 환경에서 상대를 선택하고 명령을 전달하는 오픈소스 입력 툴킷입니다. | [GitHub 저장소](https://github.com/suyoill/AI.OSS) |
 | 에어갭(AirGap) | Intragram | 같은 Wi-Fi·LAN의 기기를 직접 연결하는 P2P 메신저 프로젝트입니다. 서버나 별도 계정 없이 메시지와 파일을 주고받습니다. | [GitHub 저장소](https://github.com/gnoyx2/Intragram) |
