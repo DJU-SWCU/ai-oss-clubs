@@ -11,12 +11,13 @@
     {
       "id": "boogie",
       "title": "Boogie On & On",
-      "project_title": "프로젝트 정보 확인 중",
+      "project_title": "AI 심사위원",
       "year": 2026,
       "category": "웹 서비스",
-      "summary": "프로젝트 소개와 연결할 공개 저장소를 확인하고 있습니다.",
+      "summary": "발표 자료와 참고 자료를 대조해 예상 심사 질문과 답변 피드백을 제공하는 웹 앱입니다.",
       "tags": [],
-      "link_status": "pending"
+      "repository_url": "https://github.com/JSH-828/Boogie-ON-ON",
+      "link_status": "public"
     },
     {
       "id": "skynet",
