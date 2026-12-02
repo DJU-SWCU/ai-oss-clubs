@@ -6,7 +6,7 @@
 
 | 동아리 | 프로젝트 | 활동 주제 | 공개 저장소 |
 |---|---|---|---|
-| Boogie On & On | 프로젝트 정보 확인 중 | 프로젝트 소개와 연결할 공개 저장소를 확인하고 있습니다. | 공개 링크 준비 중 |
+| Boogie On & On | AI 심사위원 | 발표 자료와 참고 자료를 대조해 예상 심사 질문과 답변 피드백을 제공하는 웹 앱입니다. | [GitHub 저장소](https://github.com/JSH-828/Boogie-ON-ON) |
 | SkyNET | LabFlow | Python 실험의 설정·지표·로그·결과 파일을 기록하고 웹에서 실행 결과를 조회·비교하는 실험 추적 프로젝트입니다. | [GitHub 저장소](https://github.com/iian12/dju-labflow) |
 | 메국 | OSS Project CVE | 오픈소스 취약점 분석 내용과 공개된 보안 권고 관련 자료를 정리하는 프로젝트입니다. | [GitHub 저장소](https://github.com/S4lmon-SH/OSS_Project_CVE) |
 | 버디 | 버디 | 대학 장학금 지급 준비 업무를 지원하는 웹 기반 업무 보조 시스템 프로젝트입니다. | [GitHub 저장소](https://github.com/buddy-capstone/buddy-workspace) |
